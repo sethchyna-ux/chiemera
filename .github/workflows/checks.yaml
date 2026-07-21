@@ -1,5 +1,10 @@
 # This is a basic workflow to help you get started with Actions
+- name: 'notify vercel'
+  uses: 'vercel/repository-dispatch/actions/status@v1'
+  with:
+    name: Vercel - my-website: lint
 
+    
 name: CI
 
 # Controls when the workflow will run
